@@ -22,6 +22,7 @@ Maintained by the maker of [PouchWise](https://pouchwiseapp.com/). Other apps ar
 - [Pouched](https://www.pouched.app) - Usage tracking, taper plans and cost savings for Zyn, Velo and On! users.
 - [QuitNic](https://apps.apple.com/app/id6745766195) - iPhone app for quitting Zyn and smoking.
 - [NiQuit](https://www.niquit.app) - Free course, coach and quit tracker for smoking and vaping, with pouches and snus covered too.
+- [Velm](https://getvelm.com/) - iPhone quit app for nicotine pouches and snus, with a free browser craving timer.
 
 ## Apps for Smoking and Vaping
 
